@@ -1,0 +1,24 @@
+{
+  "clientId": "desktop-01",
+  "clientName": "工作电脑",
+  "actions": [
+    {
+      "id": "open-terminal",
+      "name": "终端",
+      "command": ["x-terminal-emulator"]
+    },
+    {
+      "id": "open-vscode",
+      "name": "VS Code",
+      "command": ["code", "/home/user/project"]
+    },
+    {
+      "id": "build-project",
+      "name": "编译项目",
+      "command": ["make", "-j4"],
+      "cwd": "/home/user/project",
+      "wait": true,
+      "timeout": 300
+    }
+  ]
+}
